@@ -2,14 +2,14 @@
 
 ## Project Overview
 This project analyzes Coca-Cola retail sales performance for 2022 and 2023 using Microsoft Excel.
-# It answers questions like:
+It answers questions like:
 
--How are total sales trending year over year?
--Which brands are driving the most growth?
--Which retailers contribute the most revenue?
--How does operating profit margin change quarterly?
--Which regions perform best?
-# All figures are presented in USD ($).
+How are total sales trending year over year?
+Which brands are driving the most growth?
+Which retailers contribute the most revenue?
+How does operating profit margin change quarterly?
+Which regions perform best?
+All figures are presented in USD ($).
 
 ## Tools Used
 - Microsoft Excel
@@ -32,6 +32,3 @@ This project analyzes Coca-Cola retail sales performance for 2022 and 2023 using
 - Built pivot tables for aggregation
 - Calculated year over year variance
 - designed an interactive dashboard with filters
-- Built pivot tables for aggregation
-- Calculated year-over-year variance
-- Designed an interactive dashboard with filters
